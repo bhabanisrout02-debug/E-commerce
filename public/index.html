@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MegaMart</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+
+    <link rel="icon" type="image/x-icon" href="./img/browser-firefox.svg">
+</head>
+
+<body>
+
+    <!---------- Top Bar ----------->
+    <div class="top-bar py-1">
+        <div class="container d-flex justify-content-between align-items-center small text-muted">
+            <span>Welcome to worldwide Megamart!</span>
+            <div class="d-flex align-items-center">
+                <i class="bi bi-geo-alt me-1"></i> Deliver to <strong class="mx-1">423651</strong>
+                <span class="mx-2">|</span>
+                <i class="bi bi-truck me-1"></i> Track your order
+                <span class="mx-2">|</span>
+                <i class="bi bi-stars me-1"></i> All Offers
+            </div>
+        </div>
+    </div>
+
+    <!------------- Navbar ------------->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom shadow-sm">
+        <div class="container d-flex align-items-center justify-content-between">
+
+            <div class="d-flex align-items-center">
+                <button class="btn btn-light border me-2">
+                    <i class="bi bi-list"></i>
+                </button>
+                <a class="navbar-brand fw-bold text-primary" href="#">MegaMart</a>
+            </div>
+
+            <form class="d-none d-md-flex align-items-center search-box mx-auto">
+                <span class="input-group-text bg-transparent border-0"><i class="bi bi-search"></i></span>
+                <input class="form-control border-0" type="search"
+                    placeholder="Search essentials, groceries and more..." aria-label="Search">
+                <span class="input-group-text bg-transparent border-0"><i class="bi bi-sliders"></i></span>
+            </form>
+
+            <div class="nav-icons d-flex align-items-center">
+                <a href="#" class="text-decoration-none text-dark me-3">
+                    <i class="bi bi-person me-1"></i> Sign Up/Sign In
+                </a>
+
+                <a href="#" class="text-decoration-none text-dark">
+                    <i class="bi bi-cart3 me-1"></i> Cart
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!---------------- Banner Section -------------->
+    <div class="container">
+        <div class="banner position-relative d-flex align-items-center justify-content-between p-4 rounded-4 text-white"
+            style="background-color:#1b2040;">
+            <div class="banner-text ms-4">
+                <h6 class="mb-2 fw-normal">Best Deal Online on smart watches</h6>
+                <h1 class="fw-bold display-6 mb-3">SMART WEARABLE.</h1>
+                <p class="mb-4 fs-5">UP TO <strong>80% OFF</strong></p>
+                <div class="carousel-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+
+            <div class="banner-image">
+                <img src="./img/f0c09379745c2cc486f326929cc1b8f54c4ef1b6.png" alt="Smart Watch" class="img-fluid"
+                    style="max-height:280px;">
+                <button class="arrow-btn arrow-left">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+                <button class="arrow-btn arrow-right">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!---------------- Smartphones Section -------------->
+        <div class="">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="section-title mb-0">
+                    Grab the best deal on <span>Smartphones</span>
+                </h3>
+
+                <div class="dropdown">
+                    <button class="btn btn-view-all dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Filter <i class="fas fa-arrow-right ms-2"></i>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end" id="mobile_filter">
+                        <li><a class="dropdown-item" href="#" data-name="Galaxy S22 Ultra">Galaxy S22 Ultra</a></li>
+                        <li><a class="dropdown-item" href="#" data-name="Galaxy M13 (4GB | 64 GB)">Galaxy M13</a></li>
+                        <li><a class="dropdown-item" href="#" data-name="Galaxy M33 (4GB | 64 GB)">Galaxy M33</a></li>
+                        <li><a class="dropdown-item" href="#" data-name="Galaxy M53 (4GB | 64 GB)">Galaxy M53</a></li>
+                        <li><a class="dropdown-item" href="#" data-name="all">Show All</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div>
+                <div id="smartphones-row1" class="row justify-content-between g-3"></div>
+
+
+                <div id="smartphones-row2" class="row justify-content-between"></div>
+            </div>
+        </div>
+
+
+
+        <!---------------- Daily Essentials Section -------------->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h3 class="section-title mb-0">Daily <span>Essentials</span></h3>
+            <div>
+                <button class="btn btn-view-all dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">All Products <i class="fas fa-arrow-right ms-2"></i></button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="#">Daily Essentials</a></li>
+                    <li><a class="dropdown-item" href="#">Vegetables</a></li>
+                    <li><a class="dropdown-item" href="#">Fruits</a></li>
+                    <li><a class="dropdown-item" href="#">Strawberry</a></li>
+                    <li><a class="dropdown-item" href="#">Mango</a></li>
+                    <li><a class="dropdown-item" href="#">Cherry</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="essentials-row1" class="row g-3 mb-3"></div>
+        <div id="essentials-row2" class="row g-3 mb-3"></div>
+        <div id="essentials-row3" class="row g-3 mb-5"></div>
+    </div>
+
+    <!---------------- Footer -------------->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <h5>MegaMart</h5>
+                    <p><i class="fab fa-whatsapp"></i> Contact Us</p>
+                    <p>Whatsapp<br>+1 202-918-2132</p>
+                    <p><i class="fas fa-phone"></i> Call Us<br>+1 202-918-2132</p>
+                    <div class="app-download mt-4">
+                        <p>Download App</p>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Download_on_the_App_Store_Badge.svg/320px-Download_on_the_App_Store_Badge.svg.png"
+                            alt="App Store">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/320px-Google_Play_Store_badge_EN.svg.png"
+                            alt="Google Play">
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <h5>Most Popular Categories</h5>
+                    <ul>
+                        <li><a href="#">Staples</a></li>
+                        <li><a href="#">Beverages</a></li>
+                        <li><a href="#">Personal Care</a></li>
+                        <li><a href="#">Home Care</a></li>
+                        <li><a href="#">Baby Care</a></li>
+                        <li><a href="#">Vegetables & Fruits</a></li>
+                        <li><a href="#">Snacks & Foods</a></li>
+                        <li><a href="#">Dairy & Bakery</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h5>Customer Services</h5>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">E-waste Policy</a></li>
+                        <li><a href="#">Cancellation & Return Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                © 2022 All rights reserved. Reliance Retail Ltd.
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Custom JS -->
+    <script>
+        const smartphones = [
+            { name: "Galaxy S22 (4GB | 64 GB)", currentPrice: "₹32999", oldPrice: "₹42999", savings: "₹32999", discount: "54% OFF", image: "./img/galaxys22iltra.png" },
+            { name: "Galaxy M13 (4GB | 64 GB)", currentPrice: "₹10499", oldPrice: "₹14999", savings: "₹4500", discount: "54% OFF", image: "./img/galaxym13.png" },
+            { name: "Galaxy M33 (4GB | 64 GB)", currentPrice: "₹16999", oldPrice: "₹24999", savings: "₹8000", discount: "56% OFF", image: "./img/galaxym34.png" },
+            { name: "Galaxy M53 (4GB | 64 GB)", currentPrice: "₹31999", oldPrice: "₹40999", savings: "₹9000", discount: "64% OFF", image: "./img/galaxm54.png" },
+            { name: "Galaxy S22 (4GB | 64 GB)", currentPrice: "₹67999", oldPrice: "₹85999", savings: "₹18000", discount: "66% OFF", image: "./img/s22ultra.png" }
+        ];
+        const jsondata = JSON.stringify(smartphones)
+        const parosdata = JSON.parse(jsondata)
+
+        const essentials = [
+            { name: "Daily Essentials", offer: "UP to 50% OFF", image: "./img/daily use.png" },
+            { name: "Vegetables", offer: "UP to 50% OFF", image: "./img/vegetable.png" },
+            { name: "Fruits", offer: "UP to 50% OFF", image: "./img/fruites.png" },
+            { name: "Strawberry", offer: "UP to 50% OFF", image: "./img/strowberry.png" },
+            { name: "Mango", offer: "UP to 50% OFF", image: "./img/mango.png" },
+            { name: "Cherry", offer: "UP to 50% OFF", image: "./img/chery.png" }
+        ];
+        const jsondata2 = JSON.stringify(essentials)
+        const parosdata2 = JSON.parse(jsondata2)
+
+        function createProductCard(product) {
+            return `
+        <div class="col-md-2 col-sm-4 col-6">
+          <div class="product-card">
+            <span class="discount-badge">${product.discount}</span>
+            <img src="${product.image}" alt="${product.name}" class="product-img w-100">
+            <p class="product-name">${product.name}</p>
+            <div class="product-price">
+              <span class="current-price">${product.currentPrice}</span>
+              <span class="old-price">${product.oldPrice}</span>
+            </div>
+            <p class="savings" >Save - ${product.savings}</p>
+          </div>
+        </div>
+      `;
+        }
+
+        function createCategoryCard(category) {
+            return `
+        <div class="col-md-2 col-sm-4 col-6">
+          <div class="category-card">
+            <img src="${category.image}" alt="${category.name}" class="category-img w-100">
+            <p class="category-name">${category.name}</p>
+            <p class="category-offer">${category.offer}</p>
+          </div>
+        </div>
+      `;
+        }
+
+        // render all cards
+        document.getElementById('smartphones-row1').innerHTML = parosdata.map(createProductCard).join('');
+        document.getElementById('smartphones-row2').innerHTML = parosdata.map(createProductCard).join('');
+        document.getElementById('essentials-row1').innerHTML = parosdata2.map(createCategoryCard).join('');
+        document.getElementById('essentials-row2').innerHTML = parosdata2.map(createCategoryCard).join('');
+        document.getElementById('essentials-row3').innerHTML = parosdata2.map(createCategoryCard).join('');
+
+
+        function aslam() {
+            const select_mobile = document.getElementById("mobile_filter");
+            const get_mobile = document.getElementById("mobile_row");
+            const mobile = select_mobile.value;
+
+
+            const filteredMobiles = mobileData.filter((m) => (m.name === mobile));
+
+
+            const newFilteredData = filteredMobiles.map((m) => {
+                return `
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="card product-card text-center p-2 shadow-sm">
+          <img src="${m.image}" class="card-img-top" alt="${m.name}" />
+          <div class="card-body p-2">
+            <p class="card-title small mb-1">${m.name}</p>
+            <p class="price mb-0 fw-bold">
+              ${m.price}
+              <span class="text-decoration-line-through text-muted small">${m.delete}</span>
+            </p>
+            <p class="save text-success small">${m.save}</p>
+          </div>
+        </div>
+      </div>
+    `;
+            }).join('');
+
+            get_mobile.innerHTML = newFilteredData;
+        }
+
+
+    </script>
+
+    <script src="./script.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
